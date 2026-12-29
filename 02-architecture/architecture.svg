@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="13" role="img" aria-label="Poppy lets the agent in, UCP takes the order, A2A and AG-UI stay inside">
+<rect width="760" height="640" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8a80"/></marker></defs>
+<text x="24" y="30" font-size="15" font-weight="600" fill="#1a1a18">Poppy lets the agent in, UCP takes the order, A2A and AG-UI stay inside</text>
+<rect x="24" y="148" width="712" height="204" rx="8" fill="#f2f2ee" stroke="#8a8a80" stroke-dasharray="4 4"/>
+<text x="40" y="171" font-weight="600" fill="#1a1a18">OrderReady public edge</text>
+<rect x="24" y="372" width="712" height="180" rx="8" fill="#f2f2ee" stroke="#8a8a80" stroke-dasharray="4 4"/>
+<text x="40" y="395" font-weight="600" fill="#1a1a18">OrderReady internal: never public</text>
+<g fill="none" stroke="#8a8a80" stroke-width="1.25">
+<path d="M174 80H214" marker-end="url(#arr)"/><path d="M236 108V184" marker-end="url(#arr)"/><path d="M380 108V184" marker-end="url(#arr)"/>
+<path d="M661 184V108" marker-end="url(#arr)"/><path d="M488 220H504" marker-end="url(#arr)"/><path d="M148 256V280" marker-end="url(#arr)"/>
+<path d="M380 256V280" marker-end="url(#arr)"/><path d="M380 336V412" marker-end="url(#arr)"/><path d="M290 474H220" marker-end="url(#arr)"/>
+<path d="M470 440H540" marker-end="url(#arr)"/><path d="M470 508H540" marker-end="url(#arr)"/><path d="M380 536V576" marker-end="url(#arr)"/>
+</g>
+<g fill="#ffffff" stroke="#8a8a80" stroke-width="1.25">
+<rect x="24" y="52" width="150" height="56" rx="8"/><rect x="214" y="52" width="300" height="56" rx="8"/><rect x="586" y="52" width="150" height="56" rx="8"/>
+<rect x="504" y="184" width="216" height="72" rx="8"/><rect x="40" y="280" width="680" height="56" rx="8"/>
+<rect x="40" y="412" width="180" height="124" rx="8"/><rect x="290" y="412" width="180" height="124" rx="8"/>
+<rect x="540" y="412" width="180" height="56" rx="8"/><rect x="540" y="480" width="180" height="56" rx="8"/>
+<rect x="24" y="576" width="712" height="40" rx="8"/>
+</g>
+<g fill="#dbe7f7" stroke="#2f6fd6" stroke-width="2"><rect x="40" y="184" width="216" height="72" rx="8"/><rect x="272" y="184" width="216" height="72" rx="8"/></g>
+<g text-anchor="middle" fill="#1a1a18" font-weight="600">
+<text x="99" y="76">Customer</text><text x="364" y="76">Personal agent</text><text x="661" y="76">Payment provider</text>
+<text x="148" y="208">Poppy: front door</text><text x="380" y="208">UCP: shop floor</text><text x="612" y="208">AP2: payment proof</text>
+<text x="380" y="304">MCP server: one tool layer</text><text x="130" y="462">Staff console</text><text x="380" y="462">Order agent</text>
+<text x="630" y="436">Kitchen agent</text><text x="630" y="504">Inventory agent</text>
+</g>
+<g text-anchor="middle" fill="#5c5c55" font-size="11.5">
+<text x="99" y="93">Signs in, approves</text><text x="364" y="93">Muse, Gemini, ChatGPT or any other</text><text x="661" y="93">Authorises, captures</text>
+<text x="148" y="226">Identity, sign-in, scopes</text><text x="148" y="242">/.well-known/poppy.json</text>
+<text x="380" y="226">Menu, cart, checkout, status</text><text x="380" y="242">/.well-known/ucp</text>
+<text x="612" y="226">Signed customer approval</text><text x="612" y="242">Cart and Intent Mandates</text>
+<text x="380" y="321">Menu, order and loyalty tools used by both UCP and Poppy</text>
+<text x="130" y="480">Live order cards,</text><text x="130" y="496">override and pause</text>
+<text x="380" y="480">Validates each order,</text><text x="380" y="496">creates kitchen ticket</text>
+<text x="630" y="453">Prep time, pickup slots</text><text x="630" y="521">Stock, sold-out flags</text>
+<text x="255" y="466">AG-UI</text><text x="505" y="432">A2A</text><text x="505" y="500">A2A</text>
+</g>
+<g fill="#5c5c55" font-size="11.5"><text x="244" y="132">1 identify, sign in</text><text x="388" y="132">2 browse, order, track</text><text x="653" y="132" text-anchor="end">verify mandate</text></g>
+<text x="380" y="601" text-anchor="middle" fill="#1a1a18">Core systems: menu and stock, orders, loyalty, accounts</text>
+</svg>

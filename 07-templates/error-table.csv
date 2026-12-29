@@ -1,0 +1,3 @@
+Situation,Reason code,What the agent is told,Fallback,Exposed to agent (Yes/No)
+Scope missing,scope_required,Which scope is needed,Agent asks the customer to grant it,Yes
+,,,,

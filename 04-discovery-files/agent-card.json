@@ -1,0 +1,24 @@
+{
+  "name": "OrderReady Kitchen Agent",
+  "description": "Returns prep time and pickup slots for a cart",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    {
+      "url": "https://kitchen.internal.orderready.example/a2a",
+      "protocolBinding": "JSONRPC"
+    }
+  ],
+  "capabilities": {
+    "streaming": true
+  },
+  "skills": [
+    {
+      "id": "estimate-prep",
+      "description": "Prep minutes for a list of items"
+    },
+    {
+      "id": "list-slots",
+      "description": "Pickup slots with spare capacity"
+    }
+  ]
+}

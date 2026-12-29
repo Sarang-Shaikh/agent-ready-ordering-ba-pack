@@ -1,0 +1,46 @@
+{
+  "protocol_version": "1.0",
+  "organization": {
+    "name": "OrderReady Demo Kitchen",
+    "domain": "orderready.example"
+  },
+  "auth": {
+    "issuer": "https://orderready.example/poppy",
+    "scopes": {
+      "poppy:read": "View your orders, saved usual and stamp balance",
+      "poppy:write": "Change a pickup time or save a usual",
+      "orderready.checkout:manage": "Prepare an order for you; you approve payment",
+      "orderready.loyalty:redeem": "Spend stamps on a free item; you approve each time",
+      "orderready.standing_order:manage": "Place repeat orders inside the cap you set"
+    },
+    "scope_hints": {
+      "orderready.checkout:manage": {
+        "changes": "irreversible",
+        "personal_data": true
+      },
+      "orderready.loyalty:redeem": {
+        "changes": "irreversible"
+      },
+      "orderready.standing_order:manage": {
+        "changes": "irreversible",
+        "personal_data": true
+      }
+    }
+  },
+  "agent": {
+    "protocols": [
+      {
+        "type": "ucp",
+        "endpoint": "https://orderready.example/.well-known/ucp",
+        "description": "Menu, pickup ordering and order status"
+      }
+    ]
+  },
+  "apis": [
+    {
+      "type": "mcp",
+      "url": "https://api.orderready.example/mcp",
+      "description": "Order history, usual, stamps"
+    }
+  ]
+}
